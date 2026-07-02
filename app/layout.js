@@ -13,8 +13,8 @@ const geistMono = localFont({
 });
 
 export const metadata = {
-  title: "Lemne pentru Vaslui",
-  description: "Lemne pentru Vaslui",
+  title: "Voronet Summer Camp",
+  description: "Voronet Summer Camp",
 };
 
 export default function RootLayout({ children }) {
